@@ -5,9 +5,10 @@ Welcome to my cybersecurity portfolio!
 
 I'm a cybersecurity graduate with experience in:
 
-- Network Security
-- Cloud Security
+- Networking/Network Security
+- Cloud Computing/Cloud Security
 - Digital Forensics
+- Operating Systems
 - Vulnerability Assessment
 - Homelab Administration
 - Proxmox Virtualization
